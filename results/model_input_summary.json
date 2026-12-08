@@ -1,0 +1,8 @@
+{
+  "train_rows": 81647,
+  "test_rows": 20119,
+  "target_column": "label",
+  "features_column": "features",
+  "class_weight_column": "classWeightCol",
+  "logistic_regression_uses_class_weighting": true
+}

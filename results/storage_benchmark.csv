@@ -1,0 +1,9 @@
+format,metric,value
+csv,median_read_time_sec,0.07744120899997142
+parquet,median_read_time_sec,0.1003740870000911
+csv,median_filter_time_sec,0.13360812900009478
+parquet,median_filter_time_sec,0.1098256959999162
+csv,median_agg_time_sec,0.13814473100001123
+parquet,median_agg_time_sec,0.11751851500002886
+csv,write_time_sec,0.4979890660001729
+parquet,write_time_sec,0.8321981730000516
